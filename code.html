@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUTLAY (PVT) LTD | Manpower Service & Staffing Solutions</title>
+    <meta name="description" content="OUTLAY (PVT) LTD - Trusted Manpower Service & Staffing Solutions across Sri Lanka: Seeduwa, Biyagama, Yakkala, Embilipitiya, Avissawella, Galle, and Kurunegala.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Noto Sans Sinhala"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0A192F',
+                            navy: '#112240',
+                            blue: '#1E40AF',
+                            accent: '#2563EB',
+                            light: '#EFF6FF'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', 'Noto Sans Sinhala', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(135deg, #0A192F 0%, #172A46 50%, #1E3A8A 100%);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center space-x-3">
+                    <div class="w-11 h-11 rounded-xl bg-brand-blue flex items-center justify-center text-white font-extrabold text-xl shadow-md">
+                        O
+                    </div>
+                    <div>
+                        <span class="block text-xl font-extrabold tracking-tight text-brand-dark leading-none">OUTLAY (PVT) LTD</span>
+                        <span class="block text-xs font-medium text-brand-accent mt-1">Manpower Service | Staffing Solutions</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                    <a href="#about" class="hover:text-brand-accent transition" data-en="About Us" data-si="අප ගැන">About Us</a>
+                    <a href="#services" class="hover:text-brand-accent transition" data-en="Services" data-si="සේවාවන්">Services</a>
+                    <a href="#locations" class="hover:text-brand-accent transition" data-en="Branches" data-si="ශාඛා">Branches</a>
+                    <a href="#contact" class="hover:text-brand-accent transition" data-en="Contact" data-si="සම්බන්ධ වන්න">Contact</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex items-center space-x-3">
+                    <button id="langToggle" onclick="toggleLanguage()" class="px-3.5 py-2 rounded-lg border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 transition cursor-pointer">
+                        සිංහල
+                    </button>
+                    <a href="tel:0704986900" class="hidden sm:inline-flex items-center px-4 py-2.5 rounded-lg bg-brand-accent hover:bg-brand-blue text-white text-sm font-semibold shadow-sm transition">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        070 498 6900
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20 lg:py-28 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-blue-200 text-xs font-semibold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2"></span>
+                    <span data-en="Islandwide Workforce & Recruitment Partner" data-si="දිවයින පුරා විශ්වාසවන්ත ශ්‍රම බලකා සැපයුම්කරු">Islandwide Workforce & Recruitment Partner</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                    OUTLAY (PVT) LTD
+                    <span class="block text-2xl sm:text-3xl font-semibold text-blue-300 mt-3" data-en="Manpower Service | Staffing Solutions" data-si="Manpower Service | Staffing Solutions">
+                        Manpower Service | Staffing Solutions
+                    </span>
+                </h1>
+                <p class="text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl" data-en="Connecting businesses across Sri Lanka with reliable, skilled, and trained manpower. Covering 7 key industrial and commercial hubs with rapid deployment." data-si="ශ්‍රී ලංකාවේ ප්‍රධාන වාණිජ හා කාර්මික නගර 7ක් ආවරණය කරමින් ඔබේ ව්‍යාපාරයට අවශ්‍ය දක්ෂ, පුහුණු සහ විශ්වාසවන්ත සේවක බලකාය කඩිනමින් සපයන්නෙමු.">
+                    Connecting businesses across Sri Lanka with reliable, skilled, and trained manpower. Covering 7 key industrial and commercial hubs with rapid deployment.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="px-7 py-3.5 rounded-xl bg-white text-brand-dark font-bold text-sm hover:bg-blue-50 transition shadow-lg" data-en="Request Manpower" data-si="සේවකයින් ඉල්ලුම් කරන්න">
+                        Request Manpower
+                    </a>
+                    <a href="#locations" class="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm transition" data-en="Explore Our 7 Branches" data-si="අපගේ ශාඛා 7 බලන්න">
+                        Explore Our 7 Branches
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-brand-accent font-bold text-sm uppercase tracking-wider" data-en="Who We Are" data-si="අප ගැන">Who We Are</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2 mb-6" data-en="Reliable Staffing Built for Business Growth" data-si="ඔබේ ව්‍යාපාරයේ දියුණුවට ශක්තිමත් සේවක බලකායක්">
+                        Reliable Staffing Built for Business Growth
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed mb-4" data-en="OUTLAY (PVT) LTD is a premier manpower and staffing solutions provider in Sri Lanka. We bridge the gap between growing enterprises and dedicated workers across manufacturing, logistics, hospitality, and commercial sectors." data-si="OUTLAY (PVT) LTD යනු ශ්‍රී ලංකාවේ කර්මාන්තශාලා, ගබඩා, සේවා සහ වාණිජ අංශ සඳහා ගුණාත්මක Manpower සහ Staffing විසඳුම් ලබා දෙන ප්‍රමුඛතම ආයතනයකි.">
+                        OUTLAY (PVT) LTD is a premier manpower and staffing solutions provider in Sri Lanka. We bridge the gap between growing enterprises and dedicated workers across manufacturing, logistics, hospitality, and commercial sectors.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed" data-en="With regional branches in Seeduwa, Biyagama, Yakkala, Embilipitiya, Avissawella, Galle, and Kurunegala, we ensure fast turnaround times and seamless workforce management." data-si="සීදූව, බියගම, යක්කල, ඇඹිලිපිටිය, අවිස්සාවේල්ල, ගාල්ල සහ කුරුණෑගල යන ප්‍රදේශවල පිහිටි අපගේ ජාලය හරහා ඔබට අවශ්‍ය ඕනෑම අවස්ථාවක කඩිනම් සේවාවක් ලබා දීමට අපි සූදානම්.">
+                        With regional branches in Seeduwa, Biyagama, Yakkala, Embilipitiya, Avissawella, Galle, and Kurunegala, we ensure fast turnaround times and seamless workforce management.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="text-3xl font-extrabold text-brand-accent mb-1">7+</div>
+                        <div class="text-sm font-bold text-brand-dark" data-en="Regional Hubs" data-si="ප්‍රධාන ශාඛා">Regional Hubs</div>
+                        <p class="text-xs text-slate-500 mt-1" data-en="Strategic presence across major zones" data-si="ප්‍රධාන කලාප ආවරණය කරමින්">Strategic presence across major zones</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="text-3xl font-extrabold text-brand-accent mb-1">24/7</div>
+                        <div class="text-sm font-bold text-brand-dark" data-en="Client Support" data-si="පාරිභෝගික සේවය">Client Support</div>
+                        <p class="text-xs text-slate-500 mt-1" data-en="Dedicated coordination team" data-si="කඩිනම් සම්බන්ධීකරණ කණ්ඩායම">Dedicated coordination team</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="text-3xl font-extrabold text-brand-accent mb-1">100%</div>
+                        <div class="text-sm font-bold text-brand-dark" data-en="Compliant Payroll" data-si="විධිමත් වැටුප් පරිපාලනය">Compliant Payroll</div>
+                        <p class="text-xs text-slate-500 mt-1" data-en="Transparent statutory handling" data-si="විනිවිදභාවයෙන් යුතු සේවාව">Transparent statutory handling</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="text-3xl font-extrabold text-brand-accent mb-1">Fast</div>
+                        <div class="text-sm font-bold text-brand-dark" data-en="Deployment" data-si="කඩිනම් සේවක සැපයුම">Deployment</div>
+                        <p class="text-xs text-slate-500 mt-1" data-en="Skilled & general workforce" data-si="පුහුණු සහ නුපුහුණු සේවකයින්">Skilled & general workforce</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-accent font-bold text-sm uppercase tracking-wider" data-en="What We Offer" data-si="අපගේ සේවාවන්">What We Offer</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2" data-en="Comprehensive Manpower & Staffing Solutions" data-si="පුළුල් Manpower සහ Staffing විසඳුම්">
+                    Comprehensive Manpower & Staffing Solutions
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-light text-brand-accent flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3" data-en="Manpower Supply" data-si="Manpower සැපයුම">Manpower Supply</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed" data-en="Skilled, semi-skilled, and general workers for factories, export processing zones, warehouses, construction sites, and commercial operations." data-si="කර්මාන්තශාලා, අපනයන සැකසුම් කලාප, ගබඩා (Warehouses), ඉදිකිරීම් සහ වාණිජ ආයතන සඳහා පුහුණු සහ නුපුහුණු සේවකයින් සැපයීම.">
+                        Skilled, semi-skilled, and general workers for factories, export processing zones, warehouses, construction sites, and commercial operations.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-light text-brand-accent flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3" data-en="Contract & Temporary Staffing" data-si="කොන්ත්‍රාත් සහ තාවකාලික බඳවා ගැනීම්">Contract & Temporary Staffing</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed" data-en="Flexible short-term, seasonal, and long-term staffing solutions tailored to match your production peaks and project deadlines." data-si="ඔබේ නිෂ්පාදන අවශ්‍යතා සහ ව්‍යාපෘති කාලසීමාවන්ට ගැළපෙන පරිදි කෙටිකාලීන සහ දිගුකාලීන කොන්ත්‍රාත් පදනම මත සේවකයින් ලබා දීම.">
+                        Flexible short-term, seasonal, and long-term staffing solutions tailored to match your production peaks and project deadlines.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-light text-brand-accent flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3" data-en="Workforce & Payroll Management" data-si="ශ්‍රම බලකා සහ වැටුප් කළමනාකරණය">Workforce & Payroll Management</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed" data-en="End-to-end attendance tracking, salary disbursement, EPF/ETF administration, and on-site supervision so you can focus on your core business." data-si="සේවක පැමිණීම, වැටුප් ගෙවීම්, EPF/ETF පරිපාලනය සහ අධීක්ෂණ කටයුතු විධිමත්ව ඉටු කරමින් ඔබේ ව්‍යාපාරික කටයුතු පහසු කිරීම.">
+                        End-to-end attendance tracking, salary disbursement, EPF/ETF administration, and on-site supervision so you can focus on your core business.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations / Branches Interactive Section -->
+    <section id="locations" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-accent font-bold text-sm uppercase tracking-wider" data-en="Our Network" data-si="අපගේ සේවා ජාලය">Our Network</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2" data-en="Serving 7 Key Locations Across Sri Lanka" data-si="ශ්‍රී ලංකාවේ ප්‍රධාන නගර 7ක සේවාව">
+                    Serving 7 Key Locations Across Sri Lanka
+                </h2>
+                <p class="text-slate-500 text-sm mt-3" data-en="Select a city below to inquire about staffing availability in that area." data-si="අදාළ ප්‍රදේශයේ සේවක ලබා ගැනීමේ විස්තර දැනගැනීමට පහත නගරයක් තෝරන්න.">
+                    Select a city below to inquire about staffing availability in that area.
+                </p>
+            </div>
+
+            <!-- City Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10" id="branchButtons">
+                <button onclick="selectBranch('Seeduwa')" class="branch-btn active px-5 py-2.5 rounded-full text-sm font-bold border transition cursor-pointer bg-brand-accent text-white border-brand-accent">Seeduwa</button>
+                <button onclick="selectBranch('Biyagama')" class="branch-btn px-5 py-2.5 rounded-full text-sm font-bold border border-slate-300 text-slate-700 hover:border-brand-accent transition cursor-pointer">Biyagama</button>
+                <button onclick="selectBranch('Yakkala')" class="branch-btn px-5 py-2.5 rounded-full text-sm font-bold border border-slate-300 text-slate-700 hover:border-brand-accent transition cursor-pointer">Yakkala</button>
+                <button onclick="selectBranch('Embilipitiya')" class="branch-btn px-5 py-2.5 rounded-full text-sm font-bold border border-slate-300 text-slate-700 hover:border-brand-accent transition cursor-pointer">Embilipitiya</button>
+                <button onclick="selectBranch('Avissawella')" class="branch-btn px-5 py-2.5 rounded-full text-sm font-bold border border-slate-300 text-slate-700 hover:border-brand-accent transition cursor-pointer">Avissawella</button>
+                <button onclick="selectBranch('Galle')" class="branch-btn px-5 py-2.5 rounded-full text-sm font-bold border border-slate-300 text-slate-700 hover:border-brand-accent transition cursor-pointer">Galle</button>
+                <button onclick="selectBranch('Kurunegala')" class="branch-btn px-5 py-2.5 rounded-full text-sm font-bold border border-slate-300 text-slate-700 hover:border-brand-accent transition cursor-pointer">Kurunegala</button>
+            </div>
+
+            <!-- Selected Branch Info Card -->
+            <div class="max-w-3xl mx-auto bg-slate-50 rounded-2xl p-8 border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                <div>
+                    <div class="inline-block px-3 py-1 rounded-md bg-blue-100 text-brand-blue text-xs font-bold mb-2">Active Service Hub</div>
+                    <h3 id="selectedBranchTitle" class="text-2xl font-extrabold text-brand-dark">Seeduwa Operations</h3>
+                    <p id="selectedBranchDesc" class="text-slate-600 text-sm mt-2">
+                        Rapid manpower deployment for Katunayake / Seeduwa industrial zones, logistics hubs, and factories.
+                    </p>
+                </div>
+                <a id="branchWhatsappBtn" href="https://wa.me/94704986900?text=Hello%20Outlay%20(Pvt)%20Ltd,%20I%20would%20like%20to%20inquire%20about%20manpower%20services%20in%20Seeduwa." target="_blank" class="shrink-0 inline-flex items-center px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 lg:py-24 hero-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Details -->
+                <div>
+                    <span class="text-blue-300 font-bold text-sm uppercase tracking-wider" data-en="Contact Us" data-si="අපව අමතන්න">Contact Us</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-6" data-en="Get in Touch With Outlay (Pvt) Ltd" data-si="OUTLAY (PVT) LTD සමඟ සම්බන්ධ වන්න">
+                        Get in Touch With Outlay (PVT) LTD
+                    </h2>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-8" data-en="Call or WhatsApp our hotline numbers directly for immediate staffing requirements or job inquiries." data-si="සේවක අවශ්‍යතා හෝ රැකියා විමසීම් සඳහා පහත දුරකථන අංක හරහා අපව සෘජුවම සම්බන්ධ කරගන්න.">
+                        Call or WhatsApp our hotline numbers directly for immediate staffing requirements or job inquiries.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Phone Numbers -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-semibold text-blue-300 uppercase">Hotlines / WhatsApp</div>
+                                <div class="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-base font-bold">
+                                    <a href="tel:0704986900" class="hover:text-blue-300 transition">070 498 6900</a>
+                                    <a href="tel:0740986900" class="hover:text-blue-300 transition">074 098 6900</a>
+                                    <a href="tel:0114846781" class="hover:text-blue-300 transition">011 484 6781</a>
+                                    <a href="tel:0114846782" class="hover:text-blue-300 transition">011 484 6782</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Addresses -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-semibold text-blue-300 uppercase">Office Locations</div>
+                                <p class="mt-1 text-sm font-medium text-white">New Town, Embilipitiya</p>
+                                <p class="mt-1 text-sm font-medium text-white">Commercial Park Complex, Kandy Road, Gampaha</p>
+                            </div>
+                        </div>
+
+                        <!-- Email & Social -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-semibold text-blue-300 uppercase">Email & Social Media</div>
+                                <a href="mailto:outlaymanpower111@gmail.com" class="block mt-1 text-sm font-bold hover:text-blue-300 transition">outlaymanpower111@gmail.com</a>
+                                <p class="mt-1 text-xs text-slate-300">Follow us on YouTube, Facebook, TikTok & Instagram: <span class="font-bold text-white">@Outlay</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick WhatsApp Inquiry Form -->
+                <div class="bg-white text-slate-800 rounded-2xl p-8 shadow-xl">
+                    <h3 class="text-xl font-extrabold text-brand-dark mb-2" data-en="Quick WhatsApp Message" data-si="WhatsApp හරහා කෙටි පණිවිඩයක් යවන්න">Quick WhatsApp Message</h3>
+                    <p class="text-xs text-slate-500 mb-6" data-en="Fill in your requirement below to send a direct message to our team." data-si="ඔබේ අවශ්‍යතාවය පහතින් සඳහන් කර අපගේ කණ්ඩායමට සෘජුවම යොමු කරන්න.">Fill in your requirement below to send a direct message to our team.</p>
+                    
+                    <form onsubmit="sendWhatsApp(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Your Name / Company Name</label>
+                            <input type="text" id="waName" required placeholder="e.g. ABC Manufacturing (Pvt) Ltd" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-accent">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">Preferred Location</label>
+                                <select id="waLocation" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-accent">
+                                    <option value="Seeduwa">Seeduwa</option>
+                                    <option value="Biyagama">Biyagama</option>
+                                    <option value="Yakkala">Yakkala</option>
+                                    <option value="Embilipitiya">Embilipitiya</option>
+                                    <option value="Avissawella">Avissawella</option>
+                                    <option value="Galle">Galle</option>
+                                    <option value="Kurunegala">Kurunegala</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">Inquiry Type</label>
+                                <select id="waType" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-accent">
+                                    <option value="Hire Manpower">Hire Manpower</option>
+                                    <option value="Job Seeker">Looking for a Job</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Details / Number of Workers</label>
+                            <textarea id="waMessage" rows="3" required placeholder="Describe your staffing requirement or job inquiry..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-accent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition cursor-pointer">
+                            Send via WhatsApp (070 498 6900)
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-slate-400 py-8 border-t border-slate-800 text-center text-xs">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="font-semibold text-white">OUTLAY (PVT) LTD — Manpower Service | Staffing Solutions</p>
+            <p class="mt-2">&copy; 2026 Outlay (Pvt) Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'en';
+
+        const branchData = {
+            'Seeduwa': 'Rapid manpower deployment for Katunayake / Seeduwa industrial zones, logistics hubs, and factories.',
+            'Biyagama': 'Dedicated workforce solutions for Biyagama Export Processing Zone and surrounding manufacturing plants.',
+            'Yakkala': 'Reliable staffing and commercial manpower support across Yakkala and Gampaha district.',
+            'Embilipitiya': 'Regional hub based in New Town, Embilipitiya serving Sabaragamuwa and Southern commercial operations.',
+            'Avissawella': 'Skilled and general manpower supply for Seethawaka industrial zone and Avissawella enterprises.',
+            'Galle': 'Comprehensive staffing solutions for Southern Province hospitality, logistics, and industrial sectors.',
+            'Kurunegala': 'Trusted workforce recruitment and management for Wayamba Province factories and businesses.'
+        };
+
+        function selectBranch(city) {
+            document.querySelectorAll('.branch-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-accent', 'text-white', 'border-brand-accent');
+                btn.classList.add('border-slate-300', 'text-slate-700');
+                if (btn.textContent.trim() === city) {
+                    btn.classList.add('bg-brand-accent', 'text-white', 'border-brand-accent');
+                    btn.classList.remove('border-slate-300', 'text-slate-700');
+                }
+            });
+
+            document.getElementById('selectedBranchTitle').textContent = city + ' Operations';
+            document.getElementById('selectedBranchDesc').textContent = branchData[city];
+            const msg = encodeURIComponent(`Hello Outlay (Pvt) Ltd, I would like to inquire about manpower services in ${city}.`);
+            document.getElementById('branchWhatsappBtn').href = `https://wa.me/94704986900?text=${msg}`;
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'si' : 'en';
+            document.getElementById('langToggle').textContent = currentLang === 'en' ? 'සිංහල' : 'English';
+            
+            document.querySelectorAll('[data-en]').forEach(el => {
+                el.textContent = el.getAttribute(`data-${currentLang}`);
+            });
+        }
+
+        function sendWhatsApp(e) {
+            e.preventDefault();
+            const name = document.getElementById('waName').value;
+            const location = document.getElementById('waLocation').value;
+            const type = document.getElementById('waType').value;
+            const message = document.getElementById('waMessage').value;
+
+            const text = `*OUTLAY (PVT) LTD Inquiry*%0A*Name/Company:* ${encodeURIComponent(name)}%0A*Location:* ${encodeURIComponent(location)}%0A*Type:* ${encodeURIComponent(type)}%0A*Details:* ${encodeURIComponent(message)}`;
+            window.open(`https://wa.me/94704986900?text=${text}`, '_blank');
+        }
+    </script>
+</body>
+</html>
